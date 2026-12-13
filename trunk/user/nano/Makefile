@@ -1,5 +1,5 @@
 SRC_NAME = nano-5.3
-SRC_URL = https://www.nano-editor.org/dist/v5/nano-5.3.tar.gz
+SRC_URL = https://ftp.gnu.org/gnu/nano/nano-5.3.tar.gz
 THISDIR = $(shell pwd)
 
 all: download_test extract_test config_test
